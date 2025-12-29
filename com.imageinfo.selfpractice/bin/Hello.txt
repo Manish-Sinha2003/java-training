@@ -1,0 +1,4 @@
+1. Hello, this is my first file handling programm
+2. How are you guys!!
+3. I'm Manish and i am working as software programmer trainee in imageinfosystems
+4. Thank you.....

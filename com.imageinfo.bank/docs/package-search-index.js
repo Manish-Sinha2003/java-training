@@ -1,0 +1,1 @@
+packageSearchIndex = [{"l":"All Packages","u":"allpackages-index.html"},{"m":"com.imageinfo.bank","l":"com.imageinfo.bank"}];updateSearchResults();

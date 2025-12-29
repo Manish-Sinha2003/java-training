@@ -1,0 +1,1 @@
+memberSearchIndex = [{"p":"com.imageinfo.student","c":"StudentRecord","l":"main(String[])","u":"main(java.lang.String[])"},{"p":"com.imageinfo.student","c":"StudentRecord","l":"StudentRecord()","u":"%3Cinit%3E()"}];updateSearchResults();
